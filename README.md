@@ -1,6 +1,8 @@
 #脚本说明
 测试方法
-BOC-TEST-SZWX-654456-fye%u!jgd0#
+
+BOC-TEST-SZWX-654456-fye%u!jgd0
+
 Encoding wiki
  base64
  urlBase64
